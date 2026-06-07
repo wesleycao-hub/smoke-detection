@@ -1,0 +1,21 @@
+{
+  "iou": 0.5,
+  "conf": 0.5,
+  "rate": 1.0,
+  "lat": 45.0,
+  "slope":135.0,
+  "elevation": 300,
+  "save_res_path": "D:\\dev\\smoke-detection\\pre_result",
+  "models_path": "models",
+  "open_fold": "D:\\dev\\smoke-detection\\images",
+  "show_labels": true,
+  "select_model": "yolov8s.pt",
+  "arg_ratio": 2.5,
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "root",
+  "passwd": "123456",
+  "db": "sakila",
+  "charset": "utf8",
+  "tablename": "ws_data_311b29d7611809f4"
+}
